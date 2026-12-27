@@ -1,1 +1,0 @@
-import{g as e,i,l,r,s,u}from"./index-CKdiKnbi.js";import{t}from"./RichTextView-DPgDbGFc.js";var o={class:`richtext-block`},c={class:`container`},n=u({__name:`RichText`,props:[`content`],setup(u){let n=u,a=r(()=>{let e=n.content;return e&&e.length?e:[{id:`0`,text:``}]});return(r,u)=>(e(),s(`section`,o,[i(`div`,c,[l(t,{value:a.value},null,8,[`value`])])]))}});export{n as default};
